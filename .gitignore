@@ -1,0 +1,51 @@
+# Xcode
+#
+# gitignore contributors: better-gitignore-bot, x70b1, ngerstle, herrbischoff, tprevot, lulv9, clitf
+
+## User settings
+xcuserdata/
+
+## Xcode 8 and earlier
+*.xcuserstate
+*.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+
+## Xcode 9 and later
+## Build artifacts
+*.swp
+*.lock
+DerivedData/
+build/
+
+## Swift Package Manager
+.build/
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/xcuserdata/
+
+# macOS
+#
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
